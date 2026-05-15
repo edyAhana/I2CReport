@@ -277,7 +277,9 @@ modprobe i2c-dev
 
 На скриншоте видно, что в системе есть шина с номером `0`. К шине подключено устройство с адресом `0x42` — наше устройство, так как при запуске QEMU указывался `address=0x42`.
 
-![i2cdetect](screenshots/i2cdetect.png)
+![i2cdetect](srceen-1.png)
+![i2cdetect](screen-2.png)
+
 
 ---
 
@@ -285,7 +287,7 @@ modprobe i2c-dev
 
 При чтении регистра (он единственный, поэтому без разницы что указывать) получаем `0x42` — значение по умолчанию для нашего устройства.
 
-![i2cget](screenshots/i2cget.png)
+![i2cget](screen-3.png)
 
 ---
 
@@ -293,7 +295,7 @@ modprobe i2c-dev
 
 При записи в регистр нашего устройства и последующем чтении получаем одинаковые значения, что говорит о корректности написанного устройства.
 
-![i2cset](screenshots/i2cset.png)
+![i2cset](screen-4.png)
 
 ---
 
@@ -304,7 +306,7 @@ modprobe i2c-dev
 - Изменение значения регистра видно как из гостевой ОС, так и через QMP.
 - **Вывод:** скрипт работает корректно.
 
-![Python monitor script output](screenshots/python_monitor.png)
+![Python monitor script output](screen-5.png)
 
 ---
 
